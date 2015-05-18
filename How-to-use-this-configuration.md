@@ -1,4 +1,4 @@
-#Follow the steps
+**Follow the steps**
 - First,install the package control
 [Official Tutorial](https://packagecontrol.io/installation#st3)
 - Second,clone this repo into your directory with sublime configuration file.
