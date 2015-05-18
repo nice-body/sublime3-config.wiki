@@ -10,4 +10,4 @@ $ git clone https://github.com/nice-body/sublime3-config.git User
 ```
 - Third,restart your sublime and it will automatically install those plugin.
 
-> In the process of automatic installation，if sublime frozen，your can restart it and this process will continue.
+> In the process of automatic installation,if sublime frozen,your can restart it and this process will continue.
